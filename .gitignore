@@ -1,0 +1,16 @@
+node_modules
+dist/
+__pycache__/
+.playwright-cli/
+.vite-cache/
+
+.DS_Store
+.env
+.env.*
+*.xlsx
+*.xls
+public/data/*
+!public/data/cases.json
+analysis/*.json
+analysis/*.csv
+output/
